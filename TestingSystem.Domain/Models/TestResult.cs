@@ -34,7 +34,7 @@ namespace TestingSystem.Domain.Models
             }
         }
 
-        /// <summary>Дата та час проходження.</summary>
+        /// <summary>Дата та час проходження.</summary>.
         public DateTime TakenAt { get; private set; }
 
         /// <summary>Iнiцiалiзує результат тесту.</summary>
